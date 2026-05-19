@@ -495,7 +495,7 @@
               <!-- REPLACE WITH ${product.name} IMAGE -->
               <!-- Example: <img src="your-images/${product.name.toLowerCase().replace(/[^a-z0-9]/g,'-')}.jpg" alt="${product.name}"> -->
               <!-- Or for video: <video src="your-videos/${product.name.toLowerCase().replace(/[^a-z0-9]/g,'-')}.mp4" autoplay muted loop playsinline></video> -->
-              <div class="placeholder-img">${product.placeholder}</div>
+                            ${product.name === 'FULL ACCESS [all]' ? `<img src="https://github.com/user-attachments/assets/72c9d162-3335-4cea-8ac6-de0ca5e62a6f" alt="FULL ACCESS" style="width:100%;height:100%;object-fit:cover;">` : `<div class="placeholder-img">${product.placeholder}</div>`}
               ${product.badge ? `<div class="card-badge${product.isPremium ? ' hot' : ''}">${product.badge}</div>` : ''}
             </div>
             <div class="card-info">
